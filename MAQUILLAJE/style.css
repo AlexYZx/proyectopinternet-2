@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;        /* altura completa */
+  margin: 0;
+  position: relative;  /* referencia para el footer */
+}
+
+main {
+  padding-bottom: 80px; /* reserva espacio para que el footer no lo tape */
+}
+
+body {
+  background-color: #ffffff;               /* color de respaldo (negro) */
+  background-image: url('fondo.webp');     /* imagen de fondo transparente */
+  background-repeat: no-repeat;            /* evita que se repita */
+  background-size: cover;                  /* cubre toda la pantalla */
+  background-position: center;             /* centrada */
+  line-height: 1.6;
+  color: #000000;                          /* letras blancas para que se vean sobre negro */
+}
+
+
+.cabecera {
+  background-color: #e75480; /* rosa más intenso */
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  width: 100%; /* ocupa todo el ancho */
+
+}
+
+header p {
+    color: black; /* solo los párrafos dentro del header */
+}
+
+
+.boton {
+    padding: 0.75rem 1.5rem; /* espacio interno del botón: 0.75rem arriba/abajo y 1.5rem izquierda/derecha */
+    font-size: 1.2rem;         /* tamaño de la letra dentro del botón */
+    background-color: #e75480; /* color de fondo del botón (rosa intenso) */
+    color: #fff;             /* color del texto dentro del botón (blanco) */
+    border: 3px solid #000000; /* borde negro de 1px */
+    border-radius: 0.5rem;   /* redondea las esquinas del botón */
+    cursor: pointer;         /* cambia el cursor al pasar sobre el botón para indicar que se puede hacer clic */
+    width: 250px;             /* ancho fijo del botón, así todos los botones con este estilo tendrán el mismo tamaño */
+
+}
+
+.botones {
+    display: flex;           /* organiza los botones en fila */
+    justify-content: space-between; /* uno a la izquierda y otro a la derecha */
+    width: 50%; /* el ancho del contenedor */
+    margin: 1rem auto; /* centrado horizontal */
+}
+
+
+.SN {
+  background-color:#e75480;
+  text-align: center;
+  padding: 1rem;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%; /* ocupa todo el ancho */
+}
+
+.SN a {
+  color:rgb(255, 255, 255);
+  border-style: inset;
+  border-color: #ffffff;
+  text-decoration: none;
+}
+
+.sobreNosotros {
+  text-align: center; /* centra todo el texto dentro del main */
+  margin-top: 1cm;
+}
+
+.sobreNosotros section{
+
+  border-style: groove;
+  border-color:#e75480;
+  margin-top: 1cm;
+  margin-left: 3cm;
+  margin-right: 3cm;
+
+}
